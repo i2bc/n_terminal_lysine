@@ -54,7 +54,6 @@ GCA_000146045.2_R64SacCer                       # Saccharomyces cerevisiae S288C
 GCF_000001405.40_GRCh38.p14                     # Homo sapiens GRCh38.p14             # human
 GCF_000001635.27_GRCm39                         # Mus musculus GRCm39                 # house mouse
 GCF_000002035.6_GRCz11                          # Danio rerio GRCz11                  # zebrafish
-GCF_017654675.1_J_2021                          # Xenopus laevis                      # african frog
 ```
 
 # Runing 
