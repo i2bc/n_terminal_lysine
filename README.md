@@ -1,4 +1,4 @@
-# Scripts and data files for "Encoded lysines at the beginning of coding sequences enhance translation via their A-enriched codons and side chain"
+# Scripts and data files for "Encoded Lysines At The Beginning Of Coding Sequences Increase The Output Of Translation Via Both Their A-Enriched Codons And Side Chains"
 
 Scripts are under the CeCILL 2.1 licence which is a free software licence, explicitly compatible with the GNU GPL v2.
 
