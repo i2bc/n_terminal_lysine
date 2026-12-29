@@ -4,9 +4,9 @@ Scripts are under the CeCILL 2.1 license which is a free software license, expli
 
 **Authors**
 
-- Claire Toffano-Nioche (<claire.toffano-nioche@u-psud.fr>)
+- Claire Toffano-Nioche (<claire.toffano-nioche@i2bc.paris-saclay.fr>)
 - Jean Lehmann (<rnalehmann03@gmail.com>)
-- Daniel Gautheret (<daniel.gautheret@u-psud.fr>)
+- Daniel Gautheret (<daniel.gautheret@i2bc.paris-saclay.fr>)
 
 
 # Preparing environment and data
