@@ -155,10 +155,15 @@ which generates:
 ```
 The `*.allAA_NtermExc_geeceeCDS_Toptave_iep_sp.tsv` are the resulting tables.
 
-The specific ratios of positional frequencies of codon are computed for 9 selected bacterial species (listed in `bact_9.list`):
+The specific ratios of positional frequencies of codon are computed for 2 bacterial species (Escherichia coli str. K-12 substr. MG1655, GCA_000005845.2_ASM584v2 ; GCA_002355995.1_ASM235599v1, Thermus thermophilus):
 
+- ratio with 2 codon frequencies eg. AGA/AGG
+- R ratios: AGA/(AGA+AGG) and (AGA+AGG)/(AGA+AGG+CGA+CGC+CGG+CGT)
+- K ratios: AAA/AAG and AAA/(AAA+AGG) )
 
- (ratio with 2 codon frequencies eg. AGA/AGG ; R ratios: AGA/(AGA+AGG) and (AGA+AGG)/(AGA+AGG+CGA+CGC+CGG+CGT) ; K ratios: AAA/AAG and AAA/(AAA+AGG) ) with a minimal threshold for the denominator
+with a minimal threshold of 10 for the denominator.
+
+The resulting tables are available here: https://zenodo.org/uploads/17280239
 
 ### Graphs
 
@@ -190,4 +195,5 @@ which generates:
     └── KRNHYIaa_GCA_000146045.2.png
 ```
 Resulting graphs stand in the `Tmp` repository (`pdf` and `png` formats).
-The graph for the Saccharomyces cerevisiae S288C R64 strain, `KRNHYIaa_GCA_000146045.2.pdf`, is supplied as an example of the correct operation of the codes.
+The graph for the Saccharomyces cerevisiae S288C R64 strain, `KRNHYIaa_GCA_000146045.2.pdf`, is provided as a working example of the code being executed. 
+A pdf file format of all the graphs is available here: https://zenodo.org/uploads/17280239
